@@ -1,0 +1,14 @@
+# Local saves and build products
+record.csv
+*.exe
+*.dll
+*.o
+*.obj
+/build/
+/releases/
+
+# Coursework drafts and separate experiments
+/过程性文件/
+/SDL/
+/SDL 2/
+/ffmpeg_simple_player/
